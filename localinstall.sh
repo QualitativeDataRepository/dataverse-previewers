@@ -62,7 +62,7 @@ if [ ! -d ./css ]; then
 fi
 cd ./css
 while read url; do
-    wget --quiet $url
+    wget --quiet "$url"
 done < "../urls_css.txt"
 
 cd ..
