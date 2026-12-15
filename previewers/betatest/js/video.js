@@ -60,7 +60,7 @@ function appendVideoElements(fileUrl, videoId, files, siteUrl, userLanguages, ap
         .reduce((map, item) => {
             const lang = item.label.match(regex)[2];
             const url = apiKey
-                ?`${siteUrl}/api/access/datafile/${item.dataFile.id}?gbrecs=true&amp;key=${apiKey}`
+                ?`${siteUrl}/api/access/datafile/${item.dataFile.id}?gbrecs=true&key=${apiKey}`
                 :`${siteUrl}/api/access/datafile/${item.dataFile.id}?gbrecs=true`
             map.set(url, lang);
             if (!lang) {
