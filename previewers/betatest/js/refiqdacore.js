@@ -1309,6 +1309,10 @@ function formatExcerptTooltip(excerpt, startPos, endPos) {
 
 // Update the initializeExcerptTooltips function with better error handling
 function initializeExcerptTooltips() {
+    if (typeof tippy !== 'function') {
+        return;
+    }
+
     // Destroy any existing Tippy instances to avoid duplicates
     $('.selection-with-excerpt, .selection-with-pdf-coords').each(function() {
         if (this._tippy) {
